@@ -2,7 +2,7 @@
 <html class="staticrypt-html">
     <head>
         <meta charset="utf-8" />
-        <title>FIN 203</title>
+        <title>FIN 203</title><link rel="icon" type="image/png" sizes="32x32" href="./favicon.png"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
         <meta name="viewport" content="width=device-width, initial-scale=1" />
 
         <!-- do not cache this page -->
@@ -631,7 +631,7 @@ function init(staticryptConfig, templateConfig) {
         if (typeof replaceHtmlCallback === "function") {
             replaceHtmlCallback(plainHTML);
         } else {
-            document.write(plainHTML);
+            document.write(plainHTML.replace("</title>", '</title><link rel="icon" type="image/png" sizes="32x32" href="./favicon.png"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"> '));
             document.close();
         }
 
